@@ -1,9 +1,10 @@
 
-# My personnal contributions/projets to Cleanflight community
+#My contributions/projects to Cleanflight community
 
 
 ## New features in mind
 * Lidar Lite 
+   * Step0: try Lidar without modifications ---> **Done, it works...**
    * Step1: as sonar using PWM imput
    * Step2: as sonar using I2C
    * Step3: as autoleveled sonar I2C
