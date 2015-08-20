@@ -7,3 +7,4 @@ The full range is not reached because of the clamping at 3m.
 
 So here is the wiring :
 
+![Lidar Lite PWM wiring](https://cloud.githubusercontent.com/assets/7744477/9387669/f7d5abce-4761-11e5-9c74-4e05e399c1d2.png)
