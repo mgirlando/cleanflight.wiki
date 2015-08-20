@@ -5,7 +5,7 @@
 ## New features in mind
 * Lidar Lite 
    * Step0: try Lidar without modifications ---> **Done, it works... [See Here ! ! !](https://github.com/mgirlando/cleanflight/wiki/Lidar-Lite-connected-as-PWM-with-no-software-modifications)**
-   * Step1: as sonar using PWM imput        ---> ** code writing **   
+   * Step1: as sonar using PWM imput        --->  **code writing [(see what I propose)](https://github.com/mgirlando/cleanflight/wiki/Lidar-Lite-connected-as-PWM-:-software-modification)**   
    * Step2: as sonar using I2C
    * Step3: as autoleveled sonar I2C
    * Step4: as avoidance detector
